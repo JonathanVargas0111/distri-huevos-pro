@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run build)",
+      "Bash(timeout 5 bash -c \"while ! curl -s http://localhost:3000 > /dev/null; do sleep 0.5; done && echo ''Server is ready''\")",
+      "Bash(git remote add origin https://github.com/JonathanVargas0111/distri-huevos-pro.git)",
+      "Bash(git add .)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
